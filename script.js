@@ -3,7 +3,7 @@
 // ================================================
 
 // 01/01/2027 às 00:00:00, horário de Brasília (UTC-3).
-const TARGET_DATE = new Date("2027-01-01T00:00:00-03:00").getTime();
+const TARGET_DATE = new Date("2026-12-21T00:00:00-03:00").getTime();
 
 // As fotos precisam estar na pasta Fotos, na raiz do projeto.
 // Nomes exatos: foto 1.jfif, foto 2.jfif ... foto 20.jfif.
