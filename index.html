@@ -1,182 +1,79 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="theme-color" content="#090916">
     <meta name="description" content="Uma surpresa especial preparada com carinho para Gabi.">
-
-    <title>Uma surpresa para você ♡</title>
-
-    <!-- Fontes -->
+    <title>Uma surpresa para você meeu amor ♡</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-
-    <!-- Estilos -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body class="is-locked">
 
-    <!-- =================================
-         TELA DE BLOQUEIO
-    ================================== -->
-
-    <section
-        class="lock-screen"
-        id="lock-screen"
-        aria-label="Surpresa aguardando a virada do ano"
-    >
-
+    <!-- TELA DE BLOQUEIO -->
+    <section class="lock-screen" id="lock-screen" aria-label="Surpresa aguardando a virada do ano">
         <div class="lock-stars" aria-hidden="true">
-            <span>✦</span>
-            <span>✧</span>
-            <span>✦</span>
-            <span>✧</span>
-            <span>✦</span>
-            <span>✧</span>
+            <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span>
         </div>
 
         <div class="lock-content">
-
             <div class="lock-logo">✦</div>
-
-            <p class="lock-overline">
-                UMA SURPRESA ESTÁ ESPERANDO
-            </p>
-
-            <h1>
-                Gabi
-                <span>♡</span>
-            </h1>
-
+            <p class="lock-overline">UMA SURPRESA ESTÁ ESPERANDO</p>
+            <h1>Gabi <span>♡</span></h1>
             <div class="lock-divider"></div>
 
             <p class="lock-description">
                 Preparei algo muito especial para você.
-
                 Algumas surpresas precisam esperar
                 o momento certo para acontecer...
             </p>
 
-            <p class="lock-countdown-title">
-                SUA SURPRESA SERÁ REVELADA EM
-            </p>
-
-            <!-- Contagem da tela bloqueada -->
+            <p class="lock-countdown-title">SUA SURPRESA SERÁ REVELADA EM</p>
 
             <div class="lock-countdown-grid">
-
-                <div class="lock-time-card">
-                    <strong id="lock-days">000</strong>
-                    <span>DIAS</span>
-                </div>
-
-                <div class="lock-time-card">
-                    <strong id="lock-hours">00</strong>
-                    <span>HORAS</span>
-                </div>
-
-                <div class="lock-time-card">
-                    <strong id="lock-minutes">00</strong>
-                    <span>MINUTOS</span>
-                </div>
-
-                <div class="lock-time-card">
-                    <strong id="lock-seconds">00</strong>
-                    <span>SEGUNDOS</span>
-                </div>
-
+                <div class="lock-time-card"><strong id="lock-days">000</strong><span>DIAS</span></div>
+                <div class="lock-time-card"><strong id="lock-hours">00</strong><span>HORAS</span></div>
+                <div class="lock-time-card"><strong id="lock-minutes">00</strong><span>MINUTOS</span></div>
+                <div class="lock-time-card"><strong id="lock-seconds">00</strong><span>SEGUNDOS</span></div>
             </div>
 
-            <p class="lock-date">
-                31 DE DEZEMBRO DE 2026 · 23:59
-            </p>
+            <p class="lock-date">01 DE JANEIRO DE 2027 · 00:00</p>
 
-            <!-- Botão de tentativa -->
-
-            <button
-                type="button"
-                class="lock-button"
-                id="try-open"
-            >
-                Tentar abrir minha surpresa
-                <span>♡</span>
+            <button type="button" class="lock-button" id="try-open">
+                Tentar abrir minha surpresa <span>♡</span>
             </button>
 
-            <!-- Mensagem antes da hora -->
-
-            <div
-                class="early-message"
-                id="early-message"
-                hidden
-                aria-live="polite"
-            >
-
+            <div class="early-message" id="early-message" hidden aria-live="polite">
                 <div class="early-heart">♡</div>
-
                 <h2>Calma, meu bem...</h2>
-
                 <p>
-                    Ainda não chegou a hora.
-
-                    <br><br>
-
+                    Ainda não chegou a hora.<br><br>
                     Preparei tudo com muito carinho
                     e quero que você veja quando
-                    2027 começar.
-
-                    <br><br>
-
-                    Promete esperar só mais
-                    um pouquinho?
+                    2027 começar.<br><br>
+                    Promete esperar só mais um pouquinho?
                 </p>
-
-                <span class="early-signature">
-                    Com carinho, ♡
-                </span>
-
+                <span class="early-signature">Com carinho, ♡</span>
             </div>
 
             <p class="lock-footer">
                 Algumas surpresas merecem ser esperadas.
             </p>
-
         </div>
-
     </section>
 
-
-    <!-- =================================
-         CONTEÚDO PRINCIPAL
-         Fica inacessível enquanto bloqueado.
-    ================================== -->
-
-    <div
-        class="page-shell"
-        id="page-content"
-        inert
-        aria-hidden="true"
-    >
-
-        <!-- Canvas dos efeitos -->
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div class="page-shell" id="page-content" inert aria-hidden="true">
         <canvas id="sky-canvas" aria-hidden="true"></canvas>
-
         <div class="background-glow glow-one"></div>
         <div class="background-glow glow-two"></div>
 
-        <!-- CABEÇALHO -->
-
         <header class="site-header">
-
             <a href="#inicio" class="brand">
-                <span>✦</span>
-                Para <strong>Gabi</strong>
+                <span>✦</span> Para <strong>Gabriela</strong>
             </a>
 
             <nav class="navigation">
@@ -185,27 +82,15 @@
                 <a href="#mensagem">Mensagem</a>
             </nav>
 
-            <span class="header-year">
-                2026 → 2027
-            </span>
-
+            <span class="header-year">2026 → 2027</span>
         </header>
 
-
         <main>
-
-            <!-- =================================
-                 APRESENTAÇÃO
-            ================================== -->
-
+            <!-- APRESENTAÇÃO -->
             <section class="hero-section" id="inicio">
-
                 <div class="hero-content">
-
                     <div class="eyebrow">
-                        <span></span>
-                        UMA NOVA HISTÓRIA COMEÇA
-                        <span></span>
+                        <span></span> UMA NOVA HISTÓRIA COMEÇA <span></span>
                     </div>
 
                     <h1>
@@ -222,33 +107,18 @@
                         quanto você.
                     </p>
 
-
-                    <!-- Anos -->
-
                     <div class="year-display">
-
                         <span>2026</span>
-
                         <div class="year-divider"></div>
-
                         <strong>2027</strong>
-
                     </div>
 
-
-                    <!-- Contagem principal -->
-
                     <div class="countdown-area">
-
                         <p class="countdown-heading">
                             Nosso novo capítulo começa em
                         </p>
 
-                        <div
-                            class="countdown-grid"
-                            id="countdown"
-                        >
-
+                        <div class="countdown-grid" id="countdown">
                             <div class="time-card">
                                 <strong id="days">000</strong>
                                 <span>DIAS</span>
@@ -274,24 +144,14 @@
                                 <strong id="seconds">00</strong>
                                 <span>SEGUNDOS</span>
                             </div>
-
                         </div>
 
                         <p class="timezone-note">
                             ✦ Contagem para 00:00 · Horário de Brasília
                         </p>
-
                     </div>
 
-
-                    <!-- Revelação da virada -->
-
-                    <div
-                        class="new-year-reveal"
-                        id="celebration"
-                        hidden
-                    >
-
+                    <div class="new-year-reveal" id="celebration" hidden>
                         <span class="celebration-tag">
                             ✦ CHEGOU A HORA ✦
                         </span>
@@ -303,20 +163,11 @@
                             de felicidade, amor, conquistas
                             e momentos inesquecíveis.
                         </p>
-
                     </div>
 
-
-                    <!-- Botões -->
-
                     <div class="hero-buttons">
-
-                        <a
-                            href="#retrospectiva"
-                            class="button button-primary"
-                        >
-                            Ver nossa retrospectiva
-                            <span>↗</span>
+                        <a href="#retrospectiva" class="button button-primary">
+                            Ver nossa retrospectiva <span>↗</span>
                         </a>
 
                         <button
@@ -326,64 +177,32 @@
                             aria-expanded="false"
                             aria-controls="quick-message"
                         >
-                            Uma surpresa para você
-                            <span>♡</span>
+                            Uma surpresa para você <span>♡</span>
                         </button>
-
                     </div>
 
-
-                    <!-- Mensagem extra -->
-
-                    <div
-                        class="quick-message"
-                        id="quick-message"
-                        hidden
-                    >
-
+                    <div class="quick-message" id="quick-message" hidden>
                         <span>♡</span>
-
                         <p>
-                            Meu amor, que nunca faltem motivos
+                            Gabi, que nunca faltem motivos
                             para sorrir, sonhos para realizar
                             e momentos especiais para guardar.
 
                             Feliz Ano Novo!
                         </p>
-
                     </div>
-
                 </div>
 
-
-                <!-- Indicador de rolagem -->
-
-                <a
-                    href="#retrospectiva"
-                    class="scroll-indicator"
-                    aria-label="Ver retrospectiva"
-                >
+                <a href="#retrospectiva" class="scroll-indicator" aria-label="Ver retrospectiva">
                     <span></span>
                 </a>
-
             </section>
 
-
-            <!-- =================================
-                 RETROSPECTIVA
-            ================================== -->
-
-            <section
-                class="memories-section"
-                id="retrospectiva"
-            >
-
+            <!-- RETROSPECTIVA -->
+            <section class="memories-section" id="retrospectiva">
                 <div class="section-heading">
-
                     <div class="eyebrow">
-                        <span></span>
-                        NOSSOS MOMENTOS
-                        <span></span>
+                        <span></span> NOSSOS MOMENTOS <span></span>
                     </div>
 
                     <h2>
@@ -398,214 +217,20 @@
                         Aqui estão alguns pedacinhos
                         da nossa história.
                     </p>
-
                 </div>
 
-
-                <!-- CARROSSEL -->
-
                 <div class="carousel-container">
+                    <div class="carousel-viewport" id="carousel-viewport">
 
-                    <div
-                        class="carousel-viewport"
-                        id="carousel-viewport"
-                    >
+                        <!--
+                            O JavaScript cria automaticamente
+                            as 20 fotos nesta área.
+                        -->
 
-                        <div
-                            class="carousel-track"
-                            id="carousel-track"
-                        >
-
-
-                            <!-- FOTO 01 -->
-
-                            <article class="memory-slide">
-
-                                <div class="photo-frame">
-
-                                    <div class="photo-placeholder">
-                                        <span>MEMÓRIA 01</span>
-                                        <p>Adicione sua foto aqui</p>
-                                        <small>fotos/foto-01.jpg</small>
-                                    </div>
-
-                                    <img
-                                        src="fotos/foto-01.jpg"
-                                        alt="Primeira lembrança de vocês"
-                                        loading="lazy"
-                                    >
-
-                                    <span class="photo-counter"></span>
-
-                                </div>
-
-                                <div class="memory-content">
-
-                                    <span class="memory-category">
-                                        UM MOMENTO ESPECIAL
-                                    </span>
-
-                                    <h3>
-                                        Aquelas lembranças que ficam.
-                                    </h3>
-
-                                    <p>
-                                        Um daqueles momentos que merecem
-                                        ser lembrados por muito tempo.
-                                    </p>
-
-                                    <span class="memory-decoration">♡</span>
-
-                                </div>
-
-                            </article>
-
-
-                            <!-- FOTO 02 -->
-
-                            <article class="memory-slide">
-
-                                <div class="photo-frame">
-
-                                    <div class="photo-placeholder">
-                                        <span>MEMÓRIA 02</span>
-                                        <p>Adicione sua foto aqui</p>
-                                        <small>fotos/foto-02.jpg</small>
-                                    </div>
-
-                                    <img
-                                        src="fotos/foto-02.jpg"
-                                        alt="Segunda lembrança de vocês"
-                                        loading="lazy"
-                                    >
-
-                                    <span class="photo-counter"></span>
-
-                                </div>
-
-                                <div class="memory-content">
-
-                                    <span class="memory-category">
-                                        UM DIA PARA GUARDAR
-                                    </span>
-
-                                    <h3>
-                                        Momentos simples,
-                                        sentimentos enormes.
-                                    </h3>
-
-                                    <p>
-                                        Porque nem sempre precisamos
-                                        de grandes acontecimentos
-                                        para criar boas lembranças.
-                                    </p>
-
-                                    <span class="memory-decoration">♡</span>
-
-                                </div>
-
-                            </article>
-
-
-                            <!-- FOTO 03 -->
-
-                            <article class="memory-slide">
-
-                                <div class="photo-frame">
-
-                                    <div class="photo-placeholder">
-                                        <span>MEMÓRIA 03</span>
-                                        <p>Adicione sua foto aqui</p>
-                                        <small>fotos/foto-03.jpg</small>
-                                    </div>
-
-                                    <img
-                                        src="fotos/foto-03.jpg"
-                                        alt="Terceira lembrança de vocês"
-                                        loading="lazy"
-                                    >
-
-                                    <span class="photo-counter"></span>
-
-                                </div>
-
-                                <div class="memory-content">
-
-                                    <span class="memory-category">
-                                        UMA BOA RECORDAÇÃO
-                                    </span>
-
-                                    <h3>
-                                        Mais uma página da nossa história.
-                                    </h3>
-
-                                    <p>
-                                        São esses pequenos registros
-                                        que fazem cada ano ter
-                                        um significado diferente.
-                                    </p>
-
-                                    <span class="memory-decoration">♡</span>
-
-                                </div>
-
-                            </article>
-
-
-                            <!-- FOTO 04 -->
-
-                            <article class="memory-slide">
-
-                                <div class="photo-frame">
-
-                                    <div class="photo-placeholder">
-                                        <span>MEMÓRIA 04</span>
-                                        <p>Adicione sua foto aqui</p>
-                                        <small>fotos/foto-04.jpg</small>
-                                    </div>
-
-                                    <img
-                                        src="fotos/foto-04.jpg"
-                                        alt="Quarta lembrança de vocês"
-                                        loading="lazy"
-                                    >
-
-                                    <span class="photo-counter"></span>
-
-                                </div>
-
-                                <div class="memory-content">
-
-                                    <span class="memory-category">
-                                        QUE VENHAM MUITOS OUTROS
-                                    </span>
-
-                                    <h3>
-                                        O melhor ainda está por vir.
-                                    </h3>
-
-                                    <p>
-                                        Que o próximo ano traga
-                                        ainda mais motivos
-                                        para sorrirmos juntos.
-                                    </p>
-
-                                    <span class="memory-decoration">♡</span>
-
-                                </div>
-
-                            </article>
-
-
-                        </div>
-
+                        <div class="carousel-track" id="carousel-track"></div>
                     </div>
 
-
-                    <!-- CONTROLES -->
-
                     <div class="carousel-controls">
-
                         <button
                             class="carousel-arrow"
                             id="prev-slide"
@@ -615,10 +240,7 @@
                             ←
                         </button>
 
-                        <div
-                            class="carousel-dots"
-                            id="carousel-dots"
-                        ></div>
+                        <div class="carousel-dots" id="carousel-dots"></div>
 
                         <button
                             class="carousel-arrow"
@@ -628,37 +250,20 @@
                         >
                             →
                         </button>
-
                     </div>
 
                     <p class="carousel-hint">
                         ✦ Use as setas ou deslize para passear
                         pelas lembranças.
                     </p>
-
                 </div>
-
             </section>
 
-
-            <!-- =================================
-                 MENSAGEM FINAL
-            ================================== -->
-
-            <section
-                class="message-section"
-                id="mensagem"
-            >
-
+            <!-- MENSAGEM FINAL -->
+            <section class="message-section" id="mensagem">
                 <div class="message-card">
-
-                    <span class="message-decoration decoration-left">
-                        ✧
-                    </span>
-
-                    <span class="message-decoration decoration-right">
-                        ✧
-                    </span>
+                    <span class="message-decoration decoration-left">✧</span>
+                    <span class="message-decoration decoration-right">✧</span>
 
                     <span class="message-overline">
                         UMA MENSAGEM PARA VOCÊ
@@ -689,40 +294,19 @@
                     </p>
 
                     <div class="message-signature">
-                        Com carinho,
-                        <span>♡</span>
+                        Com carinho, <span>♡</span>
                     </div>
-
                 </div>
-
             </section>
-
         </main>
 
-
-        <!-- =================================
-             RODAPÉ
-        ================================== -->
-
         <footer class="site-footer">
-
             <div class="footer-symbol">✦</div>
-
-            <p>
-                Feito com carinho para você meu nenem
-            </p>
-
-            <span>
-                2026 <span class="footer-heart">♡</span> 2027
-            </span>
-
+            <p>Feito com carinho para voce meu nenem</p>
+            <span>2026 <span class="footer-heart">♡</span> 2027</span>
         </footer>
-
     </div>
 
-
-    <!-- JavaScript -->
     <script src="script.js"></script>
-
 </body>
 </html>
